@@ -6,16 +6,16 @@ Después siguiendo los pasos de enlazamiento de GitHub con Sonar, mostrado en lo
 A partir de aqui el equipo se dividio al menos 4 tareas para cada uno, tratando de que estas tareas sean diferentes.
 A continuacion se muestran las tareas que se van a realizar y tratar de corregir:
 
-## Tarea 1:
+## Tarea 1: Don't disclose "Flask" secret keys.
 ![image](https://github.com/user-attachments/assets/ee833f7e-7d86-444e-a62d-ef69a5051ad3)
 
-## Tarea 2:
+## Tarea 2: Remove this unused argument
 ![image](https://github.com/user-attachments/assets/98c0a78a-3485-4c8d-9838-ec90c3105e7d)
 
-## Tarea 3:
+## Tarea 3: A form label must be associated with a control.
 ![image](https://github.com/user-attachments/assets/94117e97-96f9-4ffe-86ac-ee770dde2ca2)
 
-## Tarea 4:
+## Tarea 4: Delete this unreachable code or refactor the code to make it reachable.
 ![image](https://github.com/user-attachments/assets/c0555c76-f42e-4c9a-9ca9-a25481c1e248)
 
 
