@@ -80,9 +80,17 @@ En mi caso me decante por la primera opcion debido a que es la que recomendaba s
 ![image](https://github.com/user-attachments/assets/c0555c76-f42e-4c9a-9ca9-a25481c1e248)
 
 
+
 Lo primero que se hizo fue crear las incidencia en Jira, estas fue creada del tipo Error.La tarea tiene el nombre original de sonarcloud, asi como una breve descripción. El tiempo estimado se estableció superior al de sonarcloud para evitar posibles retrasos.
 
 Una vez creada se procedió a crear una rama correspondiente a ese error para poder trabajar con el.
+
+Este error simplemente se soluciono borrando la linea de código pues estaba duplicada y no era par nada útil.
+
+
+
+Tras haber hecho los commit, push y merges correspondientes el proyecto queda de la siguiente manera
+
 
 
 
