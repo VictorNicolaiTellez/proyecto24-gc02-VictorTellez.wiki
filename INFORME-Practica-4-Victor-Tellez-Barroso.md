@@ -63,6 +63,19 @@ Lo primero que se hizo fue crear las incidencia en Jira, estas fue creada del ti
 
 Una vez creada se procedió a crear una rama correspondiente a ese error para poder trabajar con el.
 
+En este error habia dos soluciones posibles: 
+La primera seria:
+                   ` <label>`
+                    `<input type="password" id="password1" name="password1" class="profile-input">`
+                    `Nueva contraseña:`
+                    `</label>`
+
+La segunda opcion seria :
+`<label for="email">Correo electrónico:</label>`
+
+En mi caso me decante por la primera opcion debido a que es la que recomendaba sonar.
+
+
 ## Tarea 4: Delete this unreachable code or refactor the code to make it reachable.
 ![image](https://github.com/user-attachments/assets/c0555c76-f42e-4c9a-9ca9-a25481c1e248)
 
