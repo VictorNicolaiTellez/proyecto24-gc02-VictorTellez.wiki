@@ -6,5 +6,12 @@ Después siguiendo los pasos de enlazamiento de GitHub con Sonar, mostrado en lo
 A partir de aqui el equipo se dividio al menos 4 tareas para cada uno, tratando de que estas tareas sean diferentes.
 A continuacion se muestran las tareas que se van a realizar y tratar de corregir:
 
+##Tarea 1:
 ![image](https://github.com/user-attachments/assets/ee833f7e-7d86-444e-a62d-ef69a5051ad3)
+
+##Tarea 2:
+![image](https://github.com/user-attachments/assets/98c0a78a-3485-4c8d-9838-ec90c3105e7d)
+
+##Tarea 3:
+
 
