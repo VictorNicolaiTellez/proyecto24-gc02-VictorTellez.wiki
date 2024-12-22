@@ -12,7 +12,7 @@ Antes de nada se realizo la sincronización de los dos repositorios de github, t
 A partir de aquí el equipo se dividió al menos 4 tareas para cada uno, tratando de que estas tareas sean diferentes.
 A continuacion se muestran las tareas que se van a realizar y tratar de corregir:
 
-## Tarea 1: Don't disclose "Flask" secret keys.
+## Tarea 1: Don't disclose "Flask" secret keys.(UP-342)
 ![image](https://github.com/user-attachments/assets/ee833f7e-7d86-444e-a62d-ef69a5051ad3)
 
 Lo primero que se hizo fue crear las incidencia en Jira, estas fue creada del tipo Error.La tarea tiene el nombre original de sonarcloud, asi como una breve descripción. El tiempo estimado se estableció superior al de sonarcloud para evitar posibles retrasos.
@@ -42,7 +42,7 @@ Y en tu código, carga las variables del archivo .env:
 3. Añadir .env a .gitignore
 Es importante agregar el archivo .env al archivo .gitignore para asegurarte de que no se suba a un repositorio de Git aunque en este caso si lo subiremos
 
-## Tarea 2: Remove this unused argument
+## Tarea 2: Remove this unused argument(UP-343)
 ![image](https://github.com/user-attachments/assets/98c0a78a-3485-4c8d-9838-ec90c3105e7d)
 
 
@@ -55,7 +55,7 @@ En este error nos pide que eliminemos lo siguiente:
 
 Aquí, el argumento temporada_id en la cadena de formato no está siendo utilizado correctamente. En lugar de temporada_id, la cadena de formato debe hacer referencia a la variable temporadaId
 
-## Tarea 3: A form label must be associated with a control.
+## Tarea 3: A form label must be associated with a control.(UP-344)
 ![image](https://github.com/user-attachments/assets/94117e97-96f9-4ffe-86ac-ee770dde2ca2)
 
 
@@ -76,7 +76,7 @@ La segunda opcion seria :
 En mi caso me decante por la primera opcion debido a que es la que recomendaba sonar.
 
 
-## Tarea 4: Delete this unreachable code or refactor the code to make it reachable.
+## Tarea 4: Delete this unreachable code or refactor the code to make it reachable.(UP-345)
 ![image](https://github.com/user-attachments/assets/c0555c76-f42e-4c9a-9ca9-a25481c1e248)
 
 
