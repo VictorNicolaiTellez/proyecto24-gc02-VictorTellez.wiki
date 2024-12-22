@@ -18,6 +18,28 @@ A continuacion se muestran las tareas que se van a realizar y tratar de corregir
 Lo primero que se hizo fue crear las incidencia en Jira, estas fue creada del tipo Error.La tarea tiene el nombre original de sonarcloud, asi como una breve descripción. El tiempo estimado se estableció superior al de sonarcloud para evitar posibles retrasos.
 
 Una vez creada se procedió a crear una rama correspondiente a ese error para poder trabajar con el.
+
+Para solucionar esta primera tarea se realizo lo siguiente:
+
+Primero, instala python-dotenv:
+                 **pip install python-dotenv**
+Luego, crea un archivo .env en la raíz de tu proyecto:
+
+                 **FLASK_SECRET_KEY="tu_clave_secreta_aqui"**
+
+Y en tu código, carga las variables del archivo .env:
+
+from dotenv import load_dotenv
+import os
+
+load_dotenv()  # Carga las variables de entorno desde el archivo .env
+
+app = Flask(__name__)
+app.config['SECRET_KEY'] = os.getenv('FLASK_SECRET_KEY')
+
+3. Añadir .env a .gitignore
+Es importante agregar el archivo .env al archivo .gitignore para asegurarte de que no se suba a un repositorio de Git aunque en este caso si lo subiremos
+
 ## Tarea 2: Remove this unused argument
 ![image](https://github.com/user-attachments/assets/98c0a78a-3485-4c8d-9838-ec90c3105e7d)
 
