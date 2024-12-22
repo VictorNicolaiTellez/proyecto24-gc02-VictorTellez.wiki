@@ -22,7 +22,9 @@ Una vez creada se procedió a crear una rama correspondiente a ese error para po
 Para solucionar esta primera tarea se realizo lo siguiente:
 
 Primero, instala python-dotenv:
+
                  **pip install python-dotenv**
+
 Luego, crea un archivo .env en la raíz de tu proyecto:
 
                  **FLASK_SECRET_KEY="tu_clave_secreta_aqui"**
