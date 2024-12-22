@@ -23,21 +23,21 @@ Para solucionar esta primera tarea se realizo lo siguiente:
 
 Primero, instala python-dotenv:
 
-   pip install python-dotenv
+   `pip install python-dotenv`
 
 Luego, crea un archivo .env en la raíz de tu proyecto:
 
-   FLASK_SECRET_KEY="tu_clave_secreta_aqui
+   `FLASK_SECRET_KEY="tu_clave_secreta_aqui`
 
 Y en tu código, carga las variables del archivo .env:
 
-  from dotenv import load_dotenv
-  import os
+`  from dotenv import load_dotenv`
+  `import os`
 
-  load_dotenv()  # Carga las variables de entorno desde el archivo .env
+  `load_dotenv()  # Carga las variables de entorno desde el archivo .env`
 
-  app = Flask(__name__)
-  app.config['SECRET_KEY'] = os.getenv('FLASK_SECRET_KEY')
+  `app = Flask(__name__)`
+  `app.config['SECRET_KEY'] = os.getenv('FLASK_SECRET_KEY')`
 
 3. Añadir .env a .gitignore
 Es importante agregar el archivo .env al archivo .gitignore para asegurarte de que no se suba a un repositorio de Git aunque en este caso si lo subiremos
