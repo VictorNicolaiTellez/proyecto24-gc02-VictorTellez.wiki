@@ -4,6 +4,10 @@ Después siguiendo los pasos de enlazamiento de GitHub con Sonar, mostrado en lo
 ![image](https://github.com/user-attachments/assets/62dd732c-5fdb-4cea-ad33-234680c58f47)
 
 
+Antes de nada se realizo la sincronización de los dos repositorios de github, tanto original como fork quedando de la siguiente manera:
+![image](https://github.com/user-attachments/assets/f5a80ba6-98b5-45b4-bd1b-520f55b7ffbb)
+
+
 
 A partir de aquí el equipo se dividió al menos 4 tareas para cada uno, tratando de que estas tareas sean diferentes.
 A continuacion se muestran las tareas que se van a realizar y tratar de corregir:
