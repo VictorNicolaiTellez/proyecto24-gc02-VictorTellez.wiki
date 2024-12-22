@@ -89,7 +89,12 @@ Este error simplemente se soluciono borrando la linea de código pues estaba dup
 
 
 
-Tras haber hecho los commit, push y merges correspondientes el proyecto queda de la siguiente manera
+Tras haber hecho los commit, push y merges correspondientes el proyecto queda de la siguiente manera:
+
+![image](https://github.com/user-attachments/assets/35d0d74c-985e-45e9-92a9-b676031cff85)
+
+
+Como podemos ver hemos solucionado los errores escogidos, pero por desgracia no hemos pasado el quality test, pero esto es debido a las restricciones que tiene sonarcloud.
 
 
 
