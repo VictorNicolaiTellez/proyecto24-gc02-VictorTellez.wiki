@@ -50,6 +50,11 @@ Lo primero que se hizo fue crear las incidencia en Jira, estas fue creada del ti
 
 Una vez creada se procedió a crear una rama correspondiente a ese error para poder trabajar con el.
 
+En este error nos pide que eliminemos lo siguiente:
+        `'/series/{id}/temporadas/{temporadaId}/capitulos'.format(id='id_example', temporada_id='temporada_id_example'),`
+
+Aquí, el argumento temporada_id en la cadena de formato no está siendo utilizado correctamente. En lugar de temporada_id, la cadena de formato debe hacer referencia a la variable temporadaId
+
 ## Tarea 3: A form label must be associated with a control.
 ![image](https://github.com/user-attachments/assets/94117e97-96f9-4ffe-86ac-ee770dde2ca2)
 
